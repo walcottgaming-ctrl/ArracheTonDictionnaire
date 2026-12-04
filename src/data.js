@@ -6,6 +6,9 @@ export const seedWords = [
   ["Bande d’abrutis", "Nom qualificatif officiel pour les 6 pelos d’infocom.", "expression"],
   ["Befale", "Manger.", "verbe"],
   ["Berzouz", "Un mec qui habite à Pont-Rousseau.", "personne"],
+  ["Con fini", "Un vrai con plus que jamais", "expression"],
+  ["Fils de mort", "Un fils de mort comme le nom l’indique", "expression"],
+  ["Gui gui", "Un petit guignol malicieux", "expression"],
   ["Guinz", "Cigarette.", "nom"],
   ["Guinzman", "Le roi des guinz.", "personne"],
   ["Haflit", "Un vicieux, un petit malin qui casse les couilles à tout le monde.", "personne"],
@@ -13,6 +16,7 @@ export const seedWords = [
   ["Mandie", "Unité de mesure ou jour de la semaine. Voisine de tyty.", "nom"],
   ["Naingui", "Conducteur de C3 bleue.", "personne"],
   ["Nehel sheitan", "Expression pour décrire une situation particulière.", "expression"],
+  ["Nehel sheitan en bécane", "Expression pour décrire une situation particulière version Martkiff sous tease", "expression"],
   ["Schmeta", "Petite peureuse.", "personne"],
   ["Tyts", "Tyty version un peu animal.", "nom"],
   ["Tyty", "Manager de l’amour à la plage, à Noirmoutier.", "personne"],
@@ -20,6 +24,6 @@ export const seedWords = [
   ["Tytycoco", "Version originale du tyty.", "nom"],
   ["Vlazep", "Très posé, situation énorme.", "expression"],
   ["Zep", "Être posé, situation à la cool.", "verbe"],
-].map(([word, definition, category], index) => ({ id: `seed-${index}`, word, definition, category, approved: true }));
+].map(([word, definition, category], index) => ({ id: "seed-" + index, word, definition, category, approved: true }));
 
 export const letters = [...new Set(seedWords.map(item => item.word[0].toLocaleUpperCase("fr")))].sort((a, b) => a.localeCompare(b, "fr"));
