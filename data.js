@@ -1,0 +1,25 @@
+export const seedWords = [
+  ["Alkarabi", "Wsh dinguerie, ou façon de jurer.", "exclamation"],
+  ["Un b", "Un mec chelou de malade.", "personne"],
+  ["Baboss", "Un individu très à la cool.", "personne"],
+  ["Un bale", "Mec zgeg à mort.", "personne"],
+  ["Bande d’abrutis", "Nom qualificatif officiel pour les 6 pelos d’infocom.", "expression"],
+  ["Befale", "Manger.", "verbe"],
+  ["Berzouz", "Un mec qui habite à Pont-Rousseau.", "personne"],
+  ["Guinz", "Cigarette.", "nom"],
+  ["Guinzman", "Le roi des guinz.", "personne"],
+  ["Haflit", "Un vicieux, un petit malin qui casse les couilles à tout le monde.", "personne"],
+  ["Hagoun", "Zgeg.", "nom"],
+  ["Mandie", "Unité de mesure ou jour de la semaine. Voisine de tyty.", "nom"],
+  ["Naingui", "Conducteur de C3 bleue.", "personne"],
+  ["Nehel sheitan", "Expression pour décrire une situation particulière.", "expression"],
+  ["Schmeta", "Petite peureuse.", "personne"],
+  ["Tyts", "Tyty version un peu animal.", "nom"],
+  ["Tyty", "Manager de l’amour à la plage, à Noirmoutier.", "personne"],
+  ["Tyty crousty", "Moitié tyty, moitié crousty. Le mélange parfait.", "expression"],
+  ["Tytycoco", "Version originale du tyty.", "nom"],
+  ["Vlazep", "Très posé, situation énorme.", "expression"],
+  ["Zep", "Être posé, situation à la cool.", "verbe"],
+].map(([word, definition, category], index) => ({ id: `seed-${index}`, word, definition, category, approved: true }));
+
+export const letters = [...new Set(seedWords.map(item => item.word[0].toLocaleUpperCase("fr")))].sort((a, b) => a.localeCompare(b, "fr"));
